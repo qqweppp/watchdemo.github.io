@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <style>
+body {
+    font-size: 20px;
+}
+</style>
+
+    <meta charset="UTF-8">
+    <title>PM06</title>
+</head>
+<script>
+function searchTable() {
+    let input = document.getElementById("search");
+    let filter = input.value.toLowerCase();
+    let table = document.querySelector("table");
+    let tr = table.getElementsByTagName("tr");
+
+    for (let i = 1; i < tr.length; i++) {
+        let text = tr[i].textContent.toLowerCase();
+        tr[i].style.display = text.includes(filter) ? "" : "none";
+    }
+}
+</script>
+
+<body>
+
+<h2>PM06</h2>
+
+<input type="text" id="search" placeholder="Поиск..." onkeyup="searchTable()"
+       style="font-size:18px; width:400px; height:35px;">
+
+
+<table border="1">
+<tr><th>№</th><th>Вопрос</th><th>Ответ</th></tr>
+
+<tr><td>1</td><td>Что включает в себя антивирусная профилактика сервера?</td><td>Установка и регулярное обновление антивирусного ПО</td></tr>
+<tr><td>2</td><td>Какой из перечисленных методов является эффективным для предотвращения вирусных атак на сервер?</td><td>Регулярное сканирование сервера</td></tr>
+<tr><td>3</td><td>Что рекомендуется делать с антивирусными базами данных?</td><td>Регулярно обновлять</td></tr>
+<tr><td>4</td><td>Какой инструмент лучше всего подходит для мониторинга вирусной активности?</td><td>Антивирусное ПО</td></tr>
+<tr><td>5</td><td>Какой способ минимизирует риск заражения сервера?</td><td>Ограничение прав доступа</td></tr>
+<tr><td>6</td><td>Как часто рекомендуется проводить полное сканирование сервера?</td><td>Раз в неделю</td></tr>
+<tr><td>7</td><td>Какую роль играет брандмауэр?</td><td>Блокирует вредоносный трафик</td></tr>
+<tr><td>8</td><td>Что делать с подозрительными вложениями?</td><td>Удалять или сканировать</td></tr>
+<tr><td>9</td><td>Какие действия уменьшают риск заражения?</td><td>Обновление операционной системы</td></tr>
+<tr><td>10</td><td>Какой тип сканирования подходит для быстрого выявления угроз?</td><td>Экспресс-сканирование</td></tr>
+
+<tr><td>11</td><td>Какую основную роль выполняет Windows Server?</td><td>Обеспечение сетевых сервисов</td></tr>
+<tr><td>12</td><td>Какая версия Windows Server впервые включила PowerShell?</td><td>Windows Server 2008</td></tr>
+<tr><td>13</td><td>Какой компонент управляет Group Policy?</td><td>Active Directory</td></tr>
+<tr><td>14</td><td>Что делает DHCP-сервер?</td><td>Назначает IP-адреса</td></tr>
+<tr><td>15</td><td>Какая технология виртуализации используется?</td><td>Hyper-V</td></tr>
+
+<tr><td>16</td><td>Оборудование для тестирования кабелей?</td><td>Сертификационный тестер</td></tr>
+<tr><td>17</td><td>Какой параметр измеряет длину кабеля?</td><td>TDR</td></tr>
+<tr><td>18</td><td>Что измеряет NEXT?</td><td>Перекрестные помехи</td></tr>
+<tr><td>19</td><td>Инструмент для поиска разрыва кабеля?</td><td>Кабельный тестер с TDR</td></tr>
+<tr><td>20</td><td>Стандарт тестирования витой пары Cat 6?</td><td>ANSI/TIA-568</td></tr>
+
+<tr><td>21</td><td>Устройство для сертификации оптоволокна?</td><td>OTDR</td></tr>
+<tr><td>22</td><td>Что проверяется при сертификации медных кабелей?</td><td>Затухание и пропускная способность</td></tr>
+<tr><td>23</td><td>Что такое отражение сигнала?</td><td>Возврат сигнала к источнику</td></tr>
+<tr><td>24</td><td>Прибор для проверки целостности кабеля?</td><td>Тестер целостности</td></tr>
+<tr><td>25</td><td>Ключевой фактор выбора тестера?</td><td>Соответствие стандартам</td></tr>
+
+<tr><td>26</td><td>Первый этап установки ОС?</td><td>Загрузка установочного носителя</td></tr>
+<tr><td>27</td><td>Что нужно сделать перед установкой ОС?</td><td>Создать резервную копию</td></tr>
+<tr><td>28</td><td>Носитель для установки ОС?</td><td>Любой из перечисленных</td></tr>
+<tr><td>29</td><td>Что делают при выборе раздела?</td><td>Форматируют и выбирают ФС</td></tr>
+<tr><td>30</td><td>Предпочтительная файловая система Windows?</td><td>NTFS</td></tr>
+
+<tr><td>31</td><td>Инструмент для создания загрузочной флешки?</td><td>Rufus</td></tr>
+<tr><td>32</td><td>Что требуется для лицензионной Windows?</td><td>Ключ активации</td></tr>
+<tr><td>33</td><td>Что настроить в BIOS/UEFI?</td><td>Загрузочное устройство</td></tr>
+<tr><td>34</td><td>Что происходит при завершении установки?</td><td>Первая загрузка системы</td></tr>
+<tr><td>35</td><td>Команда для проверки версии Windows?</td><td>winver</td></tr>
+
+<tr><td>36</td><td>Что такое системные программы?</td><td>Управляют работой компьютера</td></tr>
+<tr><td>37</td><td>Пример операционной системы?</td><td>Linux</td></tr>
+<tr><td>38</td><td>Пример системной утилиты?</td><td>Антивирус</td></tr>
+<tr><td>39</td><td>Программа для управления файлами?</td><td>Файловый менеджер</td></tr>
+<tr><td>40</td><td>Функция драйверов?</td><td>Связь ОС и оборудования</td></tr>
+
+<tr><td>41</td><td>Что такое дефрагментация?</td><td>Оптимизация хранения данных</td></tr>
+<tr><td>42</td><td>Программа для резервного копирования?</td><td>Backup-программа</td></tr>
+<tr><td>43</td><td>Что относится к инструментальным программам?</td><td>IDE</td></tr>
+<tr><td>44</td><td>Утилита диагностики памяти?</td><td>Memory Diagnostic Tool</td></tr>
+<tr><td>45</td><td>Что управляет ресурсами системы?</td><td>Ядро ОС</td></tr>
+
+<tr><td>46</td><td>Пример инструментальной программы?</td><td>Visual Studio</td></tr>
+<tr><td>47</td><td>Утилита мониторинга системы?</td><td>Task Manager</td></tr>
+<tr><td>48</td><td>Программа управления загрузкой?</td><td>Bootloader</td></tr>
+<tr><td>49</td><td>Средство восстановления системы?</td><td>Откат системы</td></tr>
+<tr><td>50</td><td>Средство администрирования?</td><td>Командная строка</td></tr>
+
+<tr><td>51</td><td>Пример LAN?</td><td>Офисная сеть</td></tr>
+<tr><td>52</td><td>Пример WAN?</td><td>Интернет</td></tr>
+<tr><td>53</td><td>Популярная топология LAN?</td><td>Звезда</td></tr>
+<tr><td>54</td><td>Устройство для соединения сетей?</td><td>Маршрутизатор</td></tr>
+<tr><td>55</td><td>Протокол глобальной сети?</td><td>TCP/IP</td></tr>
+
+<tr><td>56</td><td>Технология VLAN?</td><td>802.1Q</td></tr>
+<tr><td>57</td><td>Преимущество LAN?</td><td>Высокая скорость</td></tr>
+<tr><td>58</td><td>Технология шифрования трафика?</td><td>VPN</td></tr>
+<tr><td>59</td><td>Физическая среда LAN?</td><td>Кабель или оптоволокно</td></tr>
+<tr><td>60</td><td>Технология доступа в интернет?</td><td>Все перечисленное</td></tr>
+
+<tr><td>61</td><td>Особенность Ethernet?</td><td>Пакетная передача</td></tr>
+<tr><td>62</td><td>Тип Ethernet-кабеля?</td><td>Витая пара</td></tr>
+<tr><td>63</td><td>Стандарт 1 Гбит/с?</td><td>1000BASE-T</td></tr>
+<tr><td>64</td><td>Основной элемент Ethernet?</td><td>Коммутатор</td></tr>
+<tr><td>65</td><td>Механизм предотвращения коллизий?</td><td>CSMA/CD</td></tr>
+
+<tr><td>66</td><td>Максимальный размер кадра Ethernet?</td><td>1500 байт</td></tr>
+<tr><td>67</td><td>Кабель для 10 Гбит/с?</td><td>Cat 6a</td></tr>
+<tr><td>68</td><td>Стандарт 10G по оптоволокну?</td><td>10GBASE-SR</td></tr>
+<tr><td>69</td><td>Устройство с MAC-таблицей?</td><td>Коммутатор</td></tr>
+<tr><td>70</td><td>Топология с центральным элементом?</td><td>Звезда</td></tr>
+
+<tr><td>71</td><td>2 уровень OSI?</td><td>Канальный</td></tr>
+<tr><td>72</td><td>Функция канального уровня?</td><td>Надежная передача</td></tr>
+<tr><td>73</td><td>Технология канального уровня?</td><td>Ethernet</td></tr>
+<tr><td>74</td><td>Протокол надежности Ethernet?</td><td>MAC</td></tr>
+<tr><td>75</td><td>MAC-адрес?</td><td>Уникальный идентификатор</td></tr>
+
+<tr><td>76</td><td>Протокол точка-точка?</td><td>PPP</td></tr>
+<tr><td>77</td><td>Разделение данных на кадры?</td><td>Фрагментация</td></tr>
+<tr><td>78</td><td>Контроль ошибок?</td><td>Контрольная сумма</td></tr>
+<tr><td>79</td><td>Беспроводная технология канального уровня?</td><td>Wi-Fi</td></tr>
+<tr><td>80</td><td>Протокол поиска MAC?</td><td>ARP</td></tr>
+
+<tr><td>81</td><td>Что такое QoS?</td><td>Quality of Service</td></tr>
+<tr><td>82</td><td>Цель QoS?</td><td>Управление трафиком</td></tr>
+<tr><td>83</td><td>Приоритетный трафик?</td><td>Голос и видео</td></tr>
+<tr><td>84</td><td>Маркировка трафика?</td><td>DSCP</td></tr>
+<tr><td>85</td><td>Контроль задержек?</td><td>Контроль потока</td></tr>
+
+<tr><td>86</td><td>Транспортный протокол?</td><td>TCP</td></tr>
+<tr><td>87</td><td>Механизм приоритета?</td><td>Ранжирование</td></tr>
+<tr><td>88</td><td>Главный параметр для VoIP?</td><td>Задержка</td></tr>
+<tr><td>89</td><td>Traffic Shaping?</td><td>Регулировка скорости</td></tr>
+<tr><td>90</td><td>QoS для видео?</td><td>Управление полосой</td></tr>
+
+<tr><td>91</td><td>Что такое VLAN?</td><td>Сегментация сети</td></tr>
+<tr><td>92</td><td>Основной параметр VLAN?</td><td>VLAN ID</td></tr>
+<tr><td>93</td><td>Устройство VLAN?</td><td>Коммутатор</td></tr>
+<tr><td>94</td><td>Объединение сегментов?</td><td>Сегментация</td></tr>
+<tr><td>95</td><td>Тип VLAN для изоляции?</td><td>Voice VLAN</td></tr>
+
+<tr><td>96</td><td>Управление через CLI?</td><td>SSH / Telnet</td></tr>
+<tr><td>97</td><td>Протокол мониторинга?</td><td>SNMP</td></tr>
+<tr><td>98</td><td>Централизованное управление?</td><td>Web-интерфейс</td></tr>
+<tr><td>99</td><td>Что позволяет CLI?</td><td>Все перечисленное</td></tr>
+<tr><td>100</td><td>Управление через браузер?</td><td>Web-интерфейс</td></tr>
+<tr><td>101</td><td>Сетевое оборудование — это...</td><td>Устройства, необходимые для работы компьютерной сети</td></tr>
+<tr><td>102</td><td>Протокол для надежной передачи данных?</td><td>TCP</td></tr>
+<tr><td>103</td><td>Протокол без установления соединения?</td><td>UDP</td></tr>
+<tr><td>104</td><td>Компонент TCP/IP для маршрутизации?</td><td>IP</td></tr>
+<tr><td>105</td><td>Адрес доставки данных?</td><td>IP-адрес</td></tr>
+
+<tr><td>106</td><td>Порт HTTP?</td><td>80</td></tr>
+<tr><td>107</td><td>Протокол прикладного уровня?</td><td>HTTP</td></tr>
+<tr><td>108</td><td>Протокол диагностики сети?</td><td>ICMP</td></tr>
+<tr><td>109</td><td>Процесс разбиения данных?</td><td>Сегментация</td></tr>
+<tr><td>110</td><td>Протокол автонастройки IP?</td><td>DHCP</td></tr>
+
+<tr><td>111</td><td>Что относится к статической маршрутизации?</td><td>Ручная настройка маршрутов</td></tr>
+<tr><td>112</td><td>Протокол динамической маршрутизации?</td><td>RIP</td></tr>
+<tr><td>113</td><td>Отличие динамической маршрутизации?</td><td>Не требует вмешательства администратора</td></tr>
+<tr><td>114</td><td>Когда используют статическую маршрутизацию?</td><td>В небольших сетях</td></tr>
+<tr><td>115</td><td>Что такое динамическая маршрутизация?</td><td>Автоматическое обновление маршрутов</td></tr>
+
+<tr><td>116</td><td>Внутренний протокол маршрутизации?</td><td>OSPF</td></tr>
+<tr><td>117</td><td>Значение динамической маршрутизации?</td><td>Адаптация к изменениям сети</td></tr>
+<tr><td>118</td><td>Процесс конвергенции?</td><td>Синхронизация маршрутов</td></tr>
+<tr><td>119</td><td>Внешний протокол маршрутизации?</td><td>BGP</td></tr>
+<tr><td>120</td><td>Что нужно для статической маршрутизации?</td><td>Ручная настройка</td></tr>
+
+<tr><td>121</td><td>Внутренний протокол одной AS?</td><td>OSPF</td></tr>
+<tr><td>122</td><td>Протокол между автономными системами?</td><td>BGP</td></tr>
+<tr><td>123</td><td>Протокол с методом расстояния?</td><td>RIP</td></tr>
+<tr><td>124</td><td>Протокол состояния канала?</td><td>OSPF</td></tr>
+<tr><td>125</td><td>Гибридный протокол маршрутизации?</td><td>EIGRP</td></tr>
+
+<tr><td>126</td><td>Улучшенный вектор расстояния?</td><td>EIGRP</td></tr>
+<tr><td>127</td><td>Протокол провайдерских сетей?</td><td>BGP</td></tr>
+<tr><td>128</td><td>Где используют IS-IS?</td><td>В больших автономных системах</td></tr>
+<tr><td>129</td><td>Протокол быстрого восстановления?</td><td>EIGRP</td></tr>
+<tr><td>130</td><td>Основной протокол интернета?</td><td>BGP</td></tr>
+
+<tr><td>131</td><td>Ориентированный на соединение протокол?</td><td>TCP</td></tr>
+<tr><td>132</td><td>Протокол без подтверждений?</td><td>UDP</td></tr>
+<tr><td>133</td><td>Гарантированная доставка?</td><td>TCP</td></tr>
+<tr><td>134</td><td>Главное отличие TCP и UDP?</td><td>TCP надежный, UDP нет</td></tr>
+<tr><td>135</td><td>Протокол реального времени?</td><td>UDP</td></tr>
+
+<tr><td>136</td><td>Что верно про TCP?</td><td>Контроль потока и перегрузок</td></tr>
+<tr><td>137</td><td>Задача UDP?</td><td>Минимальная задержка</td></tr>
+<tr><td>138</td><td>Восстановление пакетов TCP?</td><td>Пересылка</td></tr>
+<tr><td>139</td><td>Что не делает TCP?</td><td>Шифрование</td></tr>
+<tr><td>140</td><td>UDP порт 53?</td><td>DNS</td></tr>
+
+<tr><td>141</td><td>Что такое firewall?</td><td>Защита сети</td></tr>
+<tr><td>142</td><td>Firewall по состоянию?</td><td>Stateful firewall</td></tr>
+<tr><td>143</td><td>Фильтрация только заголовков?</td><td>Пакетный фильтр</td></tr>
+<tr><td>144</td><td>Метод блокировки трафика?</td><td>По IP и портам</td></tr>
+<tr><td>145</td><td>Скрытие сети через прокси?</td><td>Прокси-фильтрация</td></tr>
+
+<tr><td>146</td><td>Firewall для веб-приложений?</td><td>WAF</td></tr>
+<tr><td>147</td><td>Глубокий анализ пакетов?</td><td>DPI</td></tr>
+<tr><td>148</td><td>Firewall следующего поколения?</td><td>NGFW</td></tr>
+<tr><td>149</td><td>Преимущество NAT?</td><td>Скрытие IP</td></tr>
+<tr><td>150</td><td>Протокол управления firewall?</td><td>SNMP</td></tr>
+
+<tr><td>151</td><td>Протокол маршрутизации внутри AS?</td><td>OSPF</td></tr>
+<tr><td>152</td><td>Протокол между AS?</td><td>BGP</td></tr>
+<tr><td>153</td><td>Протокол состояния канала?</td><td>OSPF</td></tr>
+<tr><td>154</td><td>Что верно про BGP?</td><td>Внешний протокол</td></tr>
+<tr><td>155</td><td>Протокол для корпоративных сетей?</td><td>OSPF</td></tr>
+
+<tr><td>156</td><td>Отличие BGP от OSPF?</td><td>BGP внешний</td></tr>
+<tr><td>157</td><td>Метрика OSPF?</td><td>Пропускная способность</td></tr>
+<tr><td>158</td><td>Процесс обмена маршрутами BGP?</td><td>Обмен маршрутами</td></tr>
+<tr><td>159</td><td>Фактор выбора маршрута BGP?</td><td>AS-путь и политика</td></tr>
+<tr><td>160</td><td>Тип маршрутизации по состоянию канала?</td><td>Link-state</td></tr>
+
+<tr><td>161</td><td>Протокол разрешения имен?</td><td>DNS</td></tr>
+<tr><td>162</td><td>Запись DNS для IP?</td><td>A</td></tr>
+<tr><td>163</td><td>Что такое кэширование DNS?</td><td>Хранение записей</td></tr>
+<tr><td>164</td><td>DNS запись для почты?</td><td>MX</td></tr>
+<tr><td>165</td><td>Основной DNS-сервер?</td><td>Ведущий</td></tr>
+
+<tr><td>166</td><td>DNS запись для маршрутизации почты?</td><td>MX</td></tr>
+<tr><td>167</td><td>Параметр передачи зон?</td><td>Zone transfer</td></tr>
+<tr><td>168</td><td>Защищённый DNS?</td><td>DNSSEC</td></tr>
+<tr><td>169</td><td>Что такое CNAME?</td><td>Псевдоним домена</td></tr>
+<tr><td>170</td><td>TTL в DNS?</td><td>Время жизни записи</td></tr>
+
+<tr><td>171</td><td>Что означает VPN?</td><td>Виртуальная частная сеть</td></tr>
+<tr><td>172</td><td>VPN между офисами?</td><td>Site-to-Site</td></tr>
+<tr><td>173</td><td>VPN для сотрудников?</td><td>Client-to-Site</td></tr>
+<tr><td>174</td><td>Протокол туннеля VPN?</td><td>IPsec</td></tr>
+<tr><td>175</td><td>VPN на SSL?</td><td>SSL VPN</td></tr>
+
+<tr><td>176</td><td>Часто используемый VPN-протокол?</td><td>IPsec</td></tr>
+<tr><td>177</td><td>Преимущество VPN?</td><td>Безопасность</td></tr>
+<tr><td>178</td><td>Удаленный доступ VPN?</td><td>Remote Access VPN</td></tr>
+<tr><td>179</td><td>Аутентификация по сертификатам?</td><td>Сертификаты</td></tr>
+<tr><td>180</td><td>VPN между офисами компании?</td><td>Site-to-Site</td></tr>
+
+<tr><td>181</td><td>Что такое Cisco Packet Tracer?</td><td>Симулятор сетей</td></tr>
+<tr><td>182</td><td>Какие сети моделирует?</td><td>LAN и WAN</td></tr>
+<tr><td>183</td><td>Формат проекта?</td><td>.pkt</td></tr>
+<tr><td>184</td><td>Какие устройства поддерживаются?</td><td>Все перечисленные</td></tr>
+<tr><td>185</td><td>Устройство маршрутизации?</td><td>Маршрутизатор</td></tr>
+
+<tr><td>186</td><td>CLI в Packet Tracer?</td><td>Конфигурация устройств</td></tr>
+<tr><td>187</td><td>Проверка интерфейсов?</td><td>show interfaces</td></tr>
+<tr><td>188</td><td>Тип подключения роутер–свитч?</td><td>Ethernet</td></tr>
+<tr><td>189</td><td>Симуляция отказа?</td><td>Отключение устройства</td></tr>
+<tr><td>190</td><td>Создание VLAN?</td><td>VLAN Management</td></tr>
+
+<tr><td>191</td><td>Настройка DHCP?</td><td>На сервере</td></tr>
+<tr><td>192</td><td>Беспроводные устройства?</td><td>Wi-Fi роутеры и ПК</td></tr>
+<tr><td>193</td><td>Команда ping?</td><td>Проверка связи</td></tr>
+<tr><td>194</td><td>Статический маршрут?</td><td>ip route</td></tr>
+<tr><td>195</td><td>Добавление устройства?</td><td>Перетаскивание</td></tr>
+
+<tr><td>196</td><td>Настройка RIP?</td><td>router rip</td></tr>
+<tr><td>197</td><td>Simulation Mode?</td><td>Тестирование трафика</td></tr>
+<tr><td>198</td><td>Главное устройство?</td><td>Все перечисленные</td></tr>
+<tr><td>199</td><td>Шлюз по умолчанию?</td><td>ip default-gateway</td></tr>
+<tr><td>200</td><td>Пароль enable?</td><td>enable secret</td></tr>
+<tr><td>201</td><td>Файловая система Linux по умолчанию?</td><td>EXT4</td></tr>
+<tr><td>202</td><td>Файловая система с журналированием?</td><td>EXT3</td></tr>
+<tr><td>203</td><td>Файловая система для высокой производительности?</td><td>XFS</td></tr>
+<tr><td>204</td><td>Файловая система со снапшотами?</td><td>Btrfs</td></tr>
+<tr><td>205</td><td>Команда проверки файловой системы?</td><td>fsck</td></tr>
+
+<tr><td>206</td><td>ФС для файлов до 16 TiB?</td><td>XFS</td></tr>
+<tr><td>207</td><td>Команда mkfs?</td><td>Форматирование ФС</td></tr>
+<tr><td>208</td><td>ФС с поддержкой сжатия?</td><td>Btrfs</td></tr>
+<tr><td>209</td><td>ФС с онлайн-проверкой?</td><td>EXT4</td></tr>
+<tr><td>210</td><td>ФС для логических томов?</td><td>LVM</td></tr>
+
+<tr><td>211</td><td>Команда создания ФС?</td><td>mkfs</td></tr>
+<tr><td>212</td><td>ФС для серверов?</td><td>XFS</td></tr>
+<tr><td>213</td><td>Команда монтирования?</td><td>mount</td></tr>
+<tr><td>214</td><td>Отличие EXT4 от EXT3?</td><td>Больше файлов</td></tr>
+<tr><td>215</td><td>Устаревшая файловая система?</td><td>EXT2</td></tr>
+
+<tr><td>216</td><td>ФС с управлением разделами?</td><td>LVM</td></tr>
+<tr><td>217</td><td>Просмотр смонтированных ФС?</td><td>mount</td></tr>
+<tr><td>218</td><td>Преимущество Btrfs?</td><td>Сжатие и снапшоты</td></tr>
+<tr><td>219</td><td>ФС для слабых ПК?</td><td>EXT2</td></tr>
+<tr><td>220</td><td>ФС для больших данных?</td><td>XFS</td></tr>
+
+<tr><td>221</td><td>Что такое Apache?</td><td>Веб-сервер</td></tr>
+<tr><td>222</td><td>Файл конфигурации Apache?</td><td>/etc/apache2/apache2.conf</td></tr>
+<tr><td>223</td><td>Перезапуск Apache?</td><td>systemctl restart apache2</td></tr>
+<tr><td>224</td><td>Модуль аутентификации?</td><td>mod_auth_basic</td></tr>
+<tr><td>225</td><td>Порт Apache?</td><td>80</td></tr>
+
+<tr><td>226</td><td>Что такое виртуальные хосты?</td><td>Несколько сайтов на одном сервере</td></tr>
+<tr><td>227</td><td>Модуль PHP?</td><td>mod_php</td></tr>
+<tr><td>228</td><td>Расширение конфигурации?</td><td>.conf</td></tr>
+<tr><td>229</td><td>Проверка статуса Apache?</td><td>systemctl status apache2</td></tr>
+<tr><td>230</td><td>Редирект HTTP→HTTPS?</td><td>mod_rewrite</td></tr>
+
+<tr><td>231</td><td>Аппаратное обеспечение LAN?</td><td>Маршрутизатор</td></tr>
+<tr><td>232</td><td>Устройство объединения сетей?</td><td>Роутер</td></tr>
+<tr><td>233</td><td>Физический уровень LAN?</td><td>Ethernet-кабель</td></tr>
+<tr><td>234</td><td>Что такое switch?</td><td>Соединяет устройства</td></tr>
+<tr><td>235</td><td>ПО для LAN?</td><td>Операционная система</td></tr>
+
+<tr><td>236</td><td>Устройство соединения сегментов?</td><td>Мост</td></tr>
+<tr><td>237</td><td>Что такое IP-адрес?</td><td>Идентификатор устройства</td></tr>
+<tr><td>238</td><td>Кабель Ethernet?</td><td>RJ-45</td></tr>
+<tr><td>239</td><td>ПО защиты сети?</td><td>Антивирус</td></tr>
+<tr><td>240</td><td>Устройство без передачи данных?</td><td>Мост</td></tr>
+
+<tr><td>241</td><td>Разрушающее ПО?</td><td>Вирусы</td></tr>
+<tr><td>242</td><td>Цель троянов?</td><td>Несанкционированный доступ</td></tr>
+<tr><td>243</td><td>ПО через почту?</td><td>Вирус</td></tr>
+<tr><td>244</td><td>Роль антивируса?</td><td>Обнаружение и удаление</td></tr>
+<tr><td>245</td><td>Что такое spyware?</td><td>Слежка за пользователем</td></tr>
+
+<tr><td>246</td><td>Сигнатурный анализ?</td><td>Поиск по сигнатурам</td></tr>
+<tr><td>247</td><td>Назначение руткитов?</td><td>Скрытие вредоносного ПО</td></tr>
+<tr><td>248</td><td>ПО без самокопирования?</td><td>Трояны</td></tr>
+<tr><td>249</td><td>Самовоспроизводящееся ПО?</td><td>Черви</td></tr>
+<tr><td>250</td><td>Эвристический анализ?</td><td>Поиск новых вирусов</td></tr>
+
+<tr><td>251</td><td>MIT App Inventor?</td><td>Создание Android-приложений</td></tr>
+<tr><td>252</td><td>Поддерживаемые устройства?</td><td>Android</td></tr>
+<tr><td>253</td><td>Окно интерфейса?</td><td>Designer</td></tr>
+<tr><td>254</td><td>Blocks Editor?</td><td>Визуальное программирование</td></tr>
+<tr><td>255</td><td>Тип программирования?</td><td>Визуальное</td></tr>
+
+<tr><td>256</td><td>Запуск приложения?</td><td>App Inventor Companion</td></tr>
+<tr><td>257</td><td>Тестирование приложения?</td><td>Через Companion</td></tr>
+<tr><td>258</td><td>Функция Button?</td><td>Действие по нажатию</td></tr>
+<tr><td>259</td><td>Хранение данных?</td><td>TinyDB</td></tr>
+<tr><td>260</td><td>Работа с БД?</td><td>Firebase</td></tr>
+
+<tr><td>261</td><td>Firewall?</td><td>Система защиты</td></tr>
+<tr><td>262</td><td>Функция firewall?</td><td>Контроль трафика</td></tr>
+<tr><td>263</td><td>Firewall сетевого уровня?</td><td>Packet-filtering</td></tr>
+<tr><td>264</td><td>Firewall уровня приложений?</td><td>Прокси</td></tr>
+<tr><td>265</td><td>Метод фильтрации?</td><td>IP и порты</td></tr>
+
+<tr><td>266</td><td>Скрытие IP?</td><td>NAT</td></tr>
+<tr><td>267</td><td>Как firewall принимает решения?</td><td>По правилам</td></tr>
+<tr><td>268</td><td>Firewall для одного ПК?</td><td>Хостовый</td></tr>
+<tr><td>269</td><td>Stateful Inspection?</td><td>Анализ соединений</td></tr>
+<tr><td>270</td><td>Механизм защиты приложений?</td><td>Прокси-фильтрация</td></tr>
+
+<tr><td>271</td><td>Протокол маршрутизации в малых сетях?</td><td>RIP</td></tr>
+<tr><td>272</td><td>Разрешение имен?</td><td>DNS</td></tr>
+<tr><td>273</td><td>Автовыдача IP?</td><td>DHCP</td></tr>
+<tr><td>274</td><td>Безопасный CLI?</td><td>SSH</td></tr>
+<tr><td>275</td><td>Маршрутизация интернета?</td><td>BGP</td></tr>
+
+<tr><td>276</td><td>Проверка доступности?</td><td>ICMP</td></tr>
+<tr><td>277</td><td>Мониторинг устройств?</td><td>SNMP</td></tr>
+<tr><td>278</td><td>Передача файлов?</td><td>FTP</td></tr>
+<tr><td>279</td><td>Разрешение IP-конфликтов?</td><td>ARP</td></tr>
+<tr><td>280</td><td>Контроль состояния сети?</td><td>SNMP</td></tr>
+
+<tr><td>281</td><td>Маршрутизация между сетями?</td><td>Маршрутизатор</td></tr>
+<tr><td>282</td><td>Уровень 2 OSI?</td><td>Коммутатор</td></tr>
+<tr><td>283</td><td>Wi-Fi доступ?</td><td>Точка доступа</td></tr>
+<tr><td>284</td><td>Динамическая маршрутизация?</td><td>Маршрутизатор</td></tr>
+<tr><td>285</td><td>Устройство без сегментации?</td><td>Хаб</td></tr>
+
+<tr><td>286</td><td>Раздача IP?</td><td>DHCP-сервер</td></tr>
+<tr><td>287</td><td>Маршрутизация VLAN?</td><td>Управляемый switch</td></tr>
+<tr><td>288</td><td>Диагностика сети?</td><td>ПК</td></tr>
+<tr><td>289</td><td>Проводная + Wi-Fi сеть?</td><td>Беспроводной роутер</td></tr>
+<tr><td>290</td><td>Интернет-эмуляция?</td><td>Cloud</td></tr>
+
+<tr><td>291</td><td>Переход в enable?</td><td>enable</td></tr>
+<tr><td>292</td><td>Настройка IP?</td><td>ip address</td></tr>
+<tr><td>293</td><td>Отключение интерфейса?</td><td>shutdown</td></tr>
+<tr><td>294</td><td>Сохранение конфигурации?</td><td>write memory</td></tr>
+<tr><td>295</td><td>Запуск OSPF?</td><td>router ospf</td></tr>
+
+<tr><td>296</td><td>Просмотр маршрутов?</td><td>show ip route</td></tr>
+<tr><td>297</td><td>Проверка связи?</td><td>ping</td></tr>
+<tr><td>298</td><td>Текущая конфигурация?</td><td>show running-config</td></tr>
+<tr><td>299</td><td>Глобальная конфигурация?</td><td>configure terminal</td></tr>
+<tr><td>300</td><td>Удаление VLAN?</td><td>delete vlan.dat</td></tr>
+
+</table>
+
+<script>
+function searchTable() {
+    let input = document.getElementById("search");
+    let filter = input.value.toLowerCase();
+    let table = document.querySelector("table");
+    let tr = table.getElementsByTagName("tr");
+
+    for (let i = 1; i < tr.length; i++) {
+        let text = tr[i].textContent.toLowerCase();
+        tr[i].style.display = text.includes(filter) ? "" : "none";
+    }
+}
+</script>
+
+</body>
+</html>
